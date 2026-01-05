@@ -14,7 +14,7 @@ Strategic Engineering Leader and Senior Staff Engineer with over a decade of exp
 
 ### **Technical Skills**
 
-* **Languages:** Python (Django), Java (Spring, Dropwizard), C\#, JavaScript ([Node.js](http://Node.js), Vue.js), SQL.
+* **Languages:** Python (Django), Java (Spring, Dropwizard), C\#, JavaScript (Node.js, Vue.js), SQL.
 
 * **Cloud & DevOps:** AWS, GCP, Docker, Kubernetes, Marathon/Mesos, Kafka, Terraform, CI/CD (Jenkins, CloudBuild).
 
